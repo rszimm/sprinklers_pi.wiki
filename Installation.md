@@ -8,10 +8,12 @@ Installation of the Sprinklers Pi software on the Raspberry Pi is very simple.  
 `wget http://stuff.intelligent-isi.com/sprinklers_pi/sprinklers_pi-1.0.4.tar.gz`
 5. Unpack the source tarball:  
 `tar -xzvf sprinklers_pi-1.0.4.tar.gz`
-6. Build and install the module:  
-`cd sprinklers_pi-1.0.4
+6. Build and install the module:
+```Shell
+cd sprinklers_pi-1.0.4
 make
-sudo make install`
+sudo make install
+```
 
 You're done!  You can either reboot the raspberry pi or just run the following to start it without a reboot:  
 `sudo /etc/init.d/sprinklers_pi start`
