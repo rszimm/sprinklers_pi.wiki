@@ -18,4 +18,6 @@ sudo make install
 You're done!  You can either reboot the raspberry pi or just run the following to start it without a reboot:  
 `sudo /etc/init.d/sprinklers_pi start`
 
+You should be able to browse to the home page at `raspberrypi1:8080` (assuming your machine name is 'raspberrypi1').  If you can't see your home page, try rebooting.  If that does not work, check the log file. [[File-locations#log-files]]
+
 Proceed to [[Configuration]] to aid you in configuring your Sprinklers Pi software
