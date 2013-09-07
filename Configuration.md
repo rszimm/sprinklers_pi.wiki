@@ -3,6 +3,8 @@ Configuration of the Sprinklers Pi module is done in the Settings screen.  Setti
 **NOTE:**  If this is your first execution, the system will startup bound to port 8080.  To browse to the home page, simply type the following as the URL into any browser on the local network (assumes the raspberrypi machine name is 'raspberrypi1'):  
 `raspberrypi1:8080`
 
+Before configuring a new system, you should check the Raspberry Pi's [[Time Zone]]
+
 A screenshot of the settings screen is below:
 ![Settings Screen](http://i.imgur.com/etvAb6G.png)
 
