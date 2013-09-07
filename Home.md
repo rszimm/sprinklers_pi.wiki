@@ -25,3 +25,8 @@ Here are number of screen shots of the mobile web pages:
 * [[Upgrading]]
 * [[Configuration]]
 * [[Weather Adjustments]]
+
+##Troubleshooting:
+* [[File Locations]]
+* [[Time Zone]]
+
