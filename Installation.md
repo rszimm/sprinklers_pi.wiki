@@ -16,4 +16,4 @@ sudo make install`
 You're done!  You can either reboot the raspberry pi or just run the following to start it without a reboot:  
 `sudo /etc/init.d/sprinklers_pi start`
 
-Proceed to [Configuration][Configuration] to aid you in configuring your Sprinklers Pi software
+Proceed to [[Configuration]] to aid you in configuring your Sprinklers Pi software
