@@ -8,7 +8,7 @@ A screenshot of the settings screen is below:
 
 The first five settings on this screen have to do with setting up Weather Underground as your weather provider.  Doing so will allow you to automatically and optionally adjust duration settings on a schedule based on the temperature, humidity, and rain.  (e.g. a hot dry day will result in a longer duration, a cool damp or rainy day will result in a shorter duration).
 
-For more details on the Weather Underground Settings go to [Weather Adjustments]
+For more details on the Weather Underground Settings go to [[Weather Adjustments]]
 
 Web Port configures the port that the web page is available on.  Set to 80 to make the Sprinklers Pi bind to the normal web page port.  The default is port 8080.
 
