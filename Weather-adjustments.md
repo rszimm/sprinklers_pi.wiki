@@ -1,0 +1,57 @@
+### Overview
+
+The software can be configured to use weather data to make adjustments to the irrigation duration automatically.  The data is retrieved from Weather Underground and uses the following parameters to adjust the duration:
+* Average humidity for the previous day.
+* Average temperature for the previous day.
+* Total precipitation for the previous day.
+* Total precipitation for the current day.
+
+### Configuration
+Bring up the settings screen:
+![Settings Screen](http://i.imgur.com/etvAb6G.png)
+
+The first five parameters are used to setup the Weather Underground connection.
+
+**WUnderground IP** configures the where the system should retrieve the data.  This should be whatever api.wunderground.com resolves to, which currently is 38.102.136.138.  This parameter will be removed and internalized in future releases of the software.
+
+**API Key** is your personal API key given to you from Weather Underground.  Obtain your free API key by signing up here: http://www.wunderground.com/weather/api/
+
+**WUnderground Type** is the type of request you are making.  Currently the system supports 5 digit zipcode OR personal weather station.
+
+One or both of **Zip** or **PWS ID** must be filled out depending on the value of the **Wunderground Type** id.  If you have a specific personal weather station you would like to pull data from, enter that information in PWS ID and make sure the type is set to PWS.
+
+Once these are set, verify your parameters by going to Advanced->WUnderground Diagnostics.  If your connection is properly configured you should see something like this:  
+![Diagnostics](http://i.imgur.com/x7Ms2jYm.png)
+
+### Using in a Schedule
+Each individual schedule can be configured to use the weather adjustments, or ignore them.  This is done by turning the Weather Adjust toggle to ON:  
+![Toggle](http://i.imgur.com/VxbIIie.png?1)
+
+### Checking the as-run Scale
+The logs contain data on how durations were adjusted due to the Weather Underground data.  Simply look at the table log and notice the column called "WUnd".  
+![logs](http://i.imgur.com/OSNY2G0m.png)  
+A 100% indicates that there was no change due to the WUnderground data.  A value higher than 100 indicates that time was added to the duration.  A value lower than 100 indicates that time was removed from the duration.  The Runtime column tells you exactly how long the the zone ran (i.e. it is the final _adjusted_ duration, or the _as-run_)
+
+### Formula for setting the Scale
+The formula used to set the scale is as follows:
+* One Half Percent for each incremental average humidity percentage above 30%.
+* Four Percent for each incremental degree Fahrenheit above 70.
+* -2% for each incremental hundredth of an inch over 0.
+In addition, the adjustment must fall in the range of 0% to 200%.
+
+The actual code for making the adjustments is located in Weather.cpp in the function Weather::GetScale.  It is provided below:
+```Shell
+int Weather::GetScale(const ReturnVals & vals) const
+{
+	if (!vals.valid)
+		return 100;
+	const int humid_factor = 30 - (vals.maxhumidity + vals.minhumidity) / 2;
+	const int temp_factor = (vals.meantempi - 70) * 4;
+	const int rain_factor = (vals.precipi + vals.precip_today) * -2;
+	const int adj = min(max(0, 100+humid_factor+temp_factor+rain_factor), 200);
+	trace(F("Adjusting H(%d)T(%d)R(%d):%d\n"), humid_factor, temp_factor, rain_factor, adj);
+	return adj;
+}
+```
+
+Please adjust these to your heart's content.  If you come up with a formula that works well, let us know over at the [forum](http://rayshobby.net/phpBB3/viewtopic.php?f=28&t=244) so we can incorporate it into the mainline code.
