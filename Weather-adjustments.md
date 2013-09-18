@@ -34,12 +34,14 @@ A 100% indicates that there was no change due to the WUnderground data.  A value
 
 ### Formula for setting the Scale
 The formula used to set the scale is as follows:
-* Average humidity for the previous day above 30% is subtracted from the weather adjustment, below 30% is added to it. Example: 77% Max Humidity + 26% Min Humidity / 2 = 51% Avg Humidity, 30% - 51% Avg Humidity = -21% Humidity Adjustment
-* 4% for each degree Fahrenheit above 70, and -4% for each degree Fahrenheit below 70.
-* -2% for each hundredth of an inch precipitation from today and yesterday. Example:
+* **Humidity:** Average humidity for the previous day above 30% is subtracted from the weather adjustment, below 30% is added to it. Example: 77% Max Humidity + 26% Min Humidity / 2 = 51% Avg Humidity, 30% - 51% Avg Humidity = -21% Humidity Adjustment
+* **Temperature:** +4% for each degree Fahrenheit above 70, and -4% for each degree Fahrenheit below 70.
+* **Precipitation:** -2% for each hundredth of an inch precipitation from today and yesterday. Example:
 0.12" rain today + 0.05" rain yesterday * 100 = 17 hundredths of an inch of rain * -2 = -34% Precipitation Adjustment
 
-In addition, the adjustment must fall in the range of 0% to 200%.
+The total weather adjustment will not exceed the range of 0% to 200%.
+
+Both the Weather Adjustment (if enabled via a Schedule, see above) and the Seasonal Adjustment are used to adjust the run time for each Zone in the schedule. For example, if the Seasonal Adjustment is 50% and the Weather Adjustment is 200% , they will add to make 100% so the run times will not be changed (see "Checking the as-run Scale" above).
 
 The actual code for making the adjustments is located in Weather.cpp in the function Weather::GetScale.  It is provided below:
 ```Shell
