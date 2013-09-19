@@ -5,6 +5,7 @@ The software can be configured to use weather data to make adjustments to the ir
 * Average temperature for the previous day.
 * Total precipitation for the previous day.
 * Total precipitation for the current day.
+The weather adjustment formula uses a baseline of 70 F (21 C), 30% Humidity and no precipitation. See below for more details.
 
 ### Configuration
 Bring up the settings screen:
