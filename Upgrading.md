@@ -4,9 +4,9 @@ To upgrade from a previous version of sprinklers Pi, use the following procedure
 
 Run this code to upgrade to the latest release:  
 ```Shell
-wget stuff.intelligent-isi.com/sprinklers_pi/sprinklers_pi-1.0.6.tar.gz  
-tar -xzvf sprinklers_pi-1.0.6.tar.gz 
-cd sprinklers_pi-1.0.6
+wget stuff.intelligent-isi.com/sprinklers_pi/sprinklers_pi-1.0.7.tar.gz  
+tar -xzvf sprinklers_pi-1.0.7.tar.gz 
+cd sprinklers_pi-1.0.7
 make
 sudo make upgrade
 ```
