@@ -1,0 +1,1 @@
+The project was created by https://github.com/rszimm in late 2013 for running an irrigation system that could adjust to weather conditions. It is currently maintained by https://github.com/nhorvath.
