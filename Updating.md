@@ -1,8 +1,8 @@
 This page assumes you have a current running installation of sprinklers_pi. If not, follow the [[Installation]] instructions.
 
-1. Stop your existing sprinklers_pi process:
+1. Stop your existing sprinklers_pi process:  
 `sudo /etc/init.d/sprinklers_pi stop`
-2. Backup your current settings:
+2. Backup your current settings:  
 `cd /usr/local/etc`
 `tar czf spinklers_pi.bak.tgz sprinklers_pi`
 3. Download the latest source tarball:  
