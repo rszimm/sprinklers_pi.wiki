@@ -4,7 +4,7 @@ NOTE If you are upgrading from version 1.0.1 please note that upgrading will era
 
 1. Stop your existing sprinklers_pi process:  
 `sudo /etc/init.d/sprinklers_pi stop`
-2. Backup your current settings:  
+2. Backup your current settings (optional, but recommended):  
 `cd /usr/local/etc`  
 `sudo tar czf spinklers_pi.bak.tgz sprinklers_pi`
 3. Download the latest source tarball:  
