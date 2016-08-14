@@ -4,7 +4,7 @@ This page assumes you have a current running installation of sprinklers_pi. If n
 `sudo /etc/init.d/sprinklers_pi stop`
 2. Backup your current settings:  
 `cd /usr/local/etc`  
-`tar czf spinklers_pi.bak.tgz sprinklers_pi`
+`sudo tar czf spinklers_pi.bak.tgz sprinklers_pi`
 3. Download the latest source tarball:  
 `wget https://github.com/rszimm/sprinklers_pi/archive/v1.0.9.tar.gz`
 4. Unpack the source tarball:  
