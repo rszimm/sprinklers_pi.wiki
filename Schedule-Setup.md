@@ -5,11 +5,11 @@ After creating your schedule make sure you enable "Run Schedules" on the main sc
 A screenshot of the schedule settings screen is below:
 ![Schedule Settings](http://i.imgur.com/57OrTAx.png?1)
 
-**Name** Name of this schedule for reference later.
+**Name**: Name of this schedule for reference later.
 
-**Enabled** Schedule will not run unless enabled.
+**Enabled**: Schedule will not run unless enabled.
 
-**Type** Select schedule mode:
+**Type**: Select schedule mode:
  * Day: Choose which days of the week to run
  * Interval: Schedule will run every N days. Where N is the number in the Interval field that appears.
 
