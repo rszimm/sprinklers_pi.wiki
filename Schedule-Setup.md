@@ -3,7 +3,7 @@ Ensure you have setup your Zones before creating a Schedule. To create a schedul
 After creating your schedule make sure you enable "Run Schedules" on the main screen. Also, anytime you use "Manual" control to turn on a zone "Run Schedules" will be disabled.
 
 A screenshot of the schedule settings screen is below:
-![](http://imgur.com/57OrTAx)
+![Schedule Settings](http://i.imgur.com/57OrTAx.png?1)
 
 **Name** Name of this schedule for reference later.
 
