@@ -5,12 +5,12 @@ Installation of the Sprinklers Pi software on the Raspberry Pi is very simple.  
 3. Install the sqlite3 library (technically this step is optional, but why not do it anyway?) and the appropriate build tools:  
 `sudo apt-get install libsqlite3-dev build-essential`
 4. Download the latest source tarball:  
-`wget https://github.com/rszimm/sprinklers_pi/archive/v1.0.9.tar.gz`
+`wget https://github.com/rszimm/sprinklers_pi/archive/v1.1.0.tar.gz`
 5. Unpack the source tarball:  
-`tar -xzvf v1.0.9.tar.gz`
+`tar -xzvf v1.1.0.tar.gz`
 6. Build and install the module:
 ```Shell
-cd sprinklers_pi-1.0.9
+cd sprinklers_pi-1.1.0
 make -lwiringPi
 sudo make install
 ```
