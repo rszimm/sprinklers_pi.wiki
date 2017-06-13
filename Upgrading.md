@@ -10,7 +10,7 @@ NOTE If you are upgrading from version 1.0.1 please note that upgrading will era
 3. Download the latest source tarball:  
 `wget https://github.com/rszimm/sprinklers_pi/archive/v1.1.0.tar.gz`
 4. Unpack the source tarball:  
-`tar -xzvf v1.1,0.tar.gz`
+`tar -xzvf v1.1.0.tar.gz`
 5. Build and install the module:
 ```Shell
 cd sprinklers_pi-1.1.0
