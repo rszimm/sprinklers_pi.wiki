@@ -7,13 +7,14 @@ NOTE If you are upgrading from version 1.0.1 please note that upgrading will era
 2. Backup your current settings (optional, but recommended):  
 `cd /usr/local/etc`  
 `sudo tar czf spinklers_pi.bak.tgz sprinklers_pi`
-3. Download the latest source tarball:  
-`wget https://github.com/rszimm/sprinklers_pi/archive/v1.1.0.tar.gz`
-4. Unpack the source tarball:  
-`tar -xzvf v1.1.0.tar.gz`
-5. Build and install the module:
+3. CD back to a place to download, unpack, and build. eg. ~/src
+4.Download the latest source tarball:  
+`wget https://github.com/rszimm/sprinklers_pi/archive/v1.1.1.tar.gz`
+5. Unpack the source tarball:  
+`tar -xzvf v1.1.1.tar.gz`
+6. Build and install the module:
 ```Shell
-cd sprinklers_pi-1.1.0
+cd sprinklers_pi-1.1.1
 make -lwiringPi
 sudo make install
 ```
