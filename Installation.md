@@ -9,7 +9,9 @@ Installation of the Sprinklers Pi software on the Raspberry Pi is very simple.  
 Where #.#.# is the latest version here: https://github.com/rszimm/sprinklers_pi/releases/latest
 5. Unpack the source tarball:  
 `tar -xzvf v#.#.#.tar.gz`
-6. Build and install the module:
+6. If you wish to use weather adjustments uncomment a weather provider in settings.h
+See the main Readme for supported providers.
+7. Build and install the module:
 ```Shell
 cd sprinklers_pi-#.#.#
 make -lwiringPi
