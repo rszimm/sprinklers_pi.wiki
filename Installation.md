@@ -14,7 +14,7 @@ See the main Readme for supported providers.
 7. Build and install the module:
 ```Shell
 cd sprinklers_pi-#.#.#
-make -lwiringPi
+make
 sudo make install
 ```
 
