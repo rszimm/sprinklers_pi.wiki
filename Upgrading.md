@@ -15,7 +15,7 @@ NOTE If you are upgrading from version 1.0.1 please note that upgrading will era
 6. Build and install the module:
 ```Shell
 cd sprinklers_pi-#.#.#
-make -lwiringPi
+make
 sudo make install
 ```
 
