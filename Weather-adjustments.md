@@ -9,7 +9,7 @@ The software can be configured to use weather data to make adjustments to the ir
 The weather adjustment formula uses a baseline of 70 F (21 C), 30% Humidity and no precipitation. See below for more details.
 
 ### Configuration
-#### Note: As of v1.2.0 you must enable a weather provider in config.h (in settings.h in versions less than 1.4.0) before building.
+#### Note: As of v1.2.0 you must enable a weather provider in config.h before building. It's in settings.h in versions less than 1.4.0.
 The configuration options on the Settings Page will differ based on your chosen provider.
 
 Bring up the settings screen:
