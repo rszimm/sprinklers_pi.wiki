@@ -15,11 +15,11 @@ NOTE If you are upgrading from version 1.0.1 please note that upgrading will era
 6. Build and install the module:
 ```Shell
 cd sprinklers_pi-#.#.#
+make clean
 make
-sudo make install
+sudo make upgrade
 ```
 
-You're done!  You can either reboot the raspberry pi or just run the following to start it without a reboot:  
-`sudo /etc/init.d/sprinklers_pi start`
+You're done!
 
 You may need to clear your browser cache after the upgrade. In chrome you do this by pressing Ctrl-Shift-Delete, make sure the "empty the cache" checkbox is checked, and click "Clear Browsing Data". On IE, press Ctrl-Shift-Delete and make sure 'Temporary Internet Files and website files" is selected. On the iPhone you do this in the Settings->Safari window.
