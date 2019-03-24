@@ -1,6 +1,6 @@
 This page assumes you have a current running installation of sprinklers_pi. If not, follow the [[Installation]] instructions.
 
-NOTE If you are upgrading from version 1.0.1 please note that upgrading will erase your settings and load the default settings. BE FOREWARNED. Upgrading from version 1.0.3 onward will not require reloading settings. The version number is located in the lower left corner of the home page
+NOTE: If you are upgrading from version 1.0.1 please note that upgrading will erase your settings and load the default settings. BE FOREWARNED. Upgrading from version 1.0.3 onward will not require reloading settings. The version number is located in the lower left corner of the home page
 
 1. Stop your existing sprinklers_pi process:  
 `sudo /etc/init.d/sprinklers_pi stop`
@@ -12,7 +12,8 @@ NOTE If you are upgrading from version 1.0.1 please note that upgrading will era
 `wget https://github.com/rszimm/sprinklers_pi/archive/v#.#.#.tar.gz` Where #.#.# is the latest version from here: https://github.com/rszimm/sprinklers_pi/releases/latest
 5. Unpack the source tarball:  
 `tar -xzvf v#.#.#.tar.gz`
-6. Build and install the module:
+6. Apply any changes you previously had to config.h
+7. Build and install the module:
 ```Shell
 cd sprinklers_pi-#.#.#
 make clean
