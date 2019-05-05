@@ -15,6 +15,8 @@ A screenshot of the schedule settings screen is below:
 
 **Time 1-4**: Schedule will run at each enabled time on every enabled day / every interval.
 
-**Zone Durations**: How long to run each zone every time the schedule runs. Zones run sequentially. Keep this in mind when selecting times to run.
+**Zone Durations**: How long to run each zone every time the schedule runs. Zones run sequentially. Keep this in mind when selecting times to run. The maximum zone duration is 255 minutes.
 
-**Weather Adjust**: When enabled will use wunderground data from the settings page to adjust watering times based on temperature, humidity, and rainfall.
+_NOTE: Setting a duration close to 255 is not recommended if you are using weather adjustments, because it will be unable to scale past 100% on hot/dry days. Instead, it's recommended to leave some head room and schedule multiple run times that add up to your desired total._
+
+**Weather Adjust**: When enabled will use weather data configured on the settings page to adjust watering times based on temperature, humidity, and rainfall.
