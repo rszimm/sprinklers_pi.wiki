@@ -12,7 +12,7 @@ The script will be called for **_every_** zone with its state whenever there is 
 
 You can do whatever you want with this information, if you want to have some locally controlled pins and some external pins you can manually pass through to the command line version of wiring pi for the local pins.
 
-You may find example zone control scripts in the scripts directory of this project as they are written and contributed back.
+You may find example zone control scripts in the [scripts directory](https://github.com/rszimm/sprinklers_pi/tree/master/scripts) of this project as they are written and contributed back.
 
 This simple example script just logs when zones are changed and passes through to wiring pi's command line `gpio` tool:
 ```bash
