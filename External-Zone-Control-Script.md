@@ -1,11 +1,11 @@
 In versions after 1.5.0 you may use an external script to control zones. Note: this feature is not available on Arduino.
 
-Create an executable file at `/usr/local/bin/sprinklers_pi_zones` and set your output type to "None" to enable this feature.
+Create an executable file at `/usr/local/bin/sprinklers_pi_zone` and set your output type to "None" to enable this feature.
 The path to the script may be changed in `config.h`.
 
 The script will be called for **_every_** zone with its state whenever there is a change to **_any_** zone. It will be called with the following signature:
 ```
-/usr/local/bin/sprinklers_pi_zones [zone_number] [state]
+/usr/local/bin/sprinklers_pi_zone [zone_number] [state]
   zone_number: integer corresponding to the zone number configured in settings
   state: 0 for "off", 1 for "on"
 ```
