@@ -1,7 +1,9 @@
 Installation of the Sprinklers Pi software on the Raspberry Pi is very simple.  Start with these steps:
 
 1. Start with a generally clean instance of Raspberry Pi Raspbian installation.  If you have software already installed, please note that the Sprinklers Pi software defaults binding to port 8080 on startup, so make sure that port is clear.
-2. You will need the WiringPi module.  Details are here: <http://wiringpi.com/download-and-install/>
+2. You will need the WiringPi module.
+Details are here: <https://github.com/WiringPi/WiringPi> 
+Pre-built releases are here: <https://github.com/WiringPi/WiringPi/releases>
 3. Install the sqlite3 library (technically this step is optional, but why not do it anyway?) and the appropriate build tools:  
 `sudo apt-get install libsqlite3-dev build-essential`
 4. Download the latest source tarball:  
